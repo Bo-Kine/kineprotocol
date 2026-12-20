@@ -256,7 +256,7 @@
     "wiki": "https://en.wikipedia.org/wiki/Cycling"
   },
   "Step-up (trap)": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Aerobic_exercise_-_public_demonstration07.jpg/500px-Aerobic_exercise_-_public_demonstration07.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Aerobic_exercise_-_public_demonstration07.jpg/500px-Aerobic_exercise_-_public_demonstration07.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "alt": "Step aerobics",
     "credit": "Wikipedia: Step aerobics",
     "wiki": "https://en.wikipedia.org/wiki/Step%20aerobics"
@@ -1310,5 +1310,11 @@
     "alt": "Step aerobics",
     "credit": "Wikipedia: Step aerobics",
     "wiki": "https://en.wikipedia.org/wiki/Step%20aerobics"
+  },
+  "Laterale shuffle (zijwaarts lopen)": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Women_walking_in_Hyderabad_street.jpg/500px-Women_walking_in_Hyderabad_street.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Walking",
+    "credit": "Wikipedia: Walking",
+    "wiki": "https://en.wikipedia.org/wiki/Walking"
   }
 }
